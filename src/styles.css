@@ -248,9 +248,12 @@ li li li::before {
 }
 @media print {
   :root {
-    --gray-1: #b0b0b0;
-    --gray-2: #cccccc;
+    --gray-1: #595959;
+    --gray-2: #595959;
     --primary: #1e90ff;
+  }
+  .project li {
+    break-inside: avoid;
   }
   body {
     width: auto;
