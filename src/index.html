@@ -24,7 +24,7 @@
           </p>
           <br />
           <p>
-            20만 유저 웹툰 서비스의 홈 로딩을 평균 6.3초에서 1.9초로 단축했고,
+            20만 유저 웹툰 서비스의 홈 로딩을 Chrome 측정 기준 평균 6.3초에서 1.9초로 단축했고,
             50만+ 다운로드 영상 콘텐츠 앱의 백오피스용 공통 디자인 시스템을
             설계·개발했습니다.
           </p>
@@ -33,6 +33,7 @@
             현재는 온라인몰과 러닝 분석·예약 서비스의 개선 과제와 로드맵을
             제안하고, 요구사항 정의부터 기술 설계·개발·운영까지 직접 맡고
             있습니다.
+            AI를 활용해 UI 검사 도구를 만들고, 검사 범위와 통과 기준은 직접 정해 결과를 검증했습니다.
           </p>
         </div>
       </section>
@@ -225,7 +226,7 @@
             </div>
 
             <div class="project">
-              <h4>모션랩 러닝 자세 분석 서비스</h4>
+              <h4>모션랩 러닝 자세 분석 서비스 (<a href="https://polyester-dogwood-a3b.notion.site/RACEMENT-3ff232fab02e80dbb27cffdcbb779393?source=copy_link" target="_blank" rel="noopener noreferrer">화면 및 시연</a>)</h4>
               <time>2026. 3 - 2026. 4 (후면 개발) / 2026. 8 - 2026. 9 (측면 확장)</time>
               <ul>
                 <li>
@@ -267,7 +268,7 @@
               <time>2024. 1 - 2024. 11</time>
               <ul>
                 <li>
-                  <p>Studio와 Admin이 공유하던 UI에서 Studio만 디자인을 전면 변경해야 하는 문제</p>
+                  <p>영상 콘텐츠 서비스(<a href="https://home.zuicy.ai/" target="_blank" rel="noopener noreferrer">ZUICY</a>)의 Studio와 Admin이 공유하던 UI에서 Studio만 디자인을 전면 변경해야 하는 문제</p>
                   <p>→ 동작은 공유하고 테마는 앱별로 적용할 수 있도록 일부 컴포넌트를 Headless 구조로 설계. Storybook으로 사용법을 정리하고 ESM·CJS 패키지로 두 앱에 제공</p>
                 </li>
               </ul>
@@ -298,7 +299,7 @@
               <ul>
                 <li>
                   <p>대분류 12개·소분류 41개의 연산 설정 화면을 추적하고 확장하기 어려운 문제</p>
-                  <p>→ 설정 데이터 구조에 맞춰 UI를 트리로 재구성하고, 최대 5단계 AND/OR 조건을 노드로 연결·편집하도록 구현</p>
+                  <p>→ 설정 데이터 구조에 맞춰 UI를 트리로 재구성하고, 최대 5단계 AND/OR 조건을 노드로 연결·편집하도록 구현 (<a href="https://polyester-dogwood-a3b.notion.site/Zuicy-Studio-GUI-148232fab02e804fa82dffb0b3081cc1" target="_blank" rel="noopener noreferrer">화면 및 시연</a>)</p>
                 </li>
               </ul>
               <h5>사용 기술</h5>
@@ -310,7 +311,7 @@
               <time>2023. 12 - 2024. 7</time>
               <ul>
                 <li>
-                  <p>편집기의 확대·이동에도 댓글이 같은 작업 위치를 가리켜야 하는 문제</p>
+                  <p>편집기의 확대·이동에도 댓글이 같은 작업 위치를 가리켜야 하는 문제 (<a href="https://youtu.be/2QoI5w8fTOs" target="_blank" rel="noopener noreferrer">댓글 기능 시연</a>)</p>
                   <p>→ React Flow와 브라우저의 좌표계를 변환해 확대·이동 중에도 댓글 핀이 같은 위치를 가리키도록 구현</p>
                 </li>
                 <li>
@@ -358,12 +359,12 @@
           </div>
           <div class="experience__right">
             <div class="project">
-              <h4>페이지 렌더링 성능 개선</h4>
+              <h4>페이지 렌더링 성능 개선 (<a href="https://polyester-dogwood-a3b.notion.site/2019-156232fab02e8039ad77fddb03bbb1ec?pvs=4" target="_blank" rel="noopener noreferrer">경쟁사간 렌더링 성능 비교 결과 상세 내용</a>)</h4>
               <time>2019. 9 - 2019. 12</time>
               <ul>
                 <li>
                   <p>웹툰 서비스 7곳의 로딩 흐름을 비교해 이미지 전송과 표시 방식을 개선 대상으로 선정</p>
-                  <p>→ WebP 지원 여부에 따라 이미지 포맷을 나눔. 당시 Chrome 홈 로딩 평균 6.3초 → 1.9초 기록</p>
+                  <p>→ WebP 지원 여부에 따라 이미지 포맷을 나눔 (<a href="https://polyester-dogwood-a3b.notion.site/WebP-2019-156232fab02e80719a4df34ca8f5ab0d?pvs=4" target="_blank" rel="noopener noreferrer">지원 브라우저 검토 및 압축률 비교 상세 내용</a>). 당시 Chrome 홈 로딩 평균 6.3초 → 1.9초 기록</p>
                   <p>→ 이미지 지연 로딩과 HTTP/2도 적용. 각각의 성능 기여도는 별도로 측정하지 않음</p>
                 </li>
               </ul>
